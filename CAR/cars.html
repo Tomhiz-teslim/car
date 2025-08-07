@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cars-fantasy</title>
+    <link rel="stylesheet" href="./cars.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="shortcut icon" href="./assets/favicon.svg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Aladin&family=Kablammo&family=Lobster&family=Merienda:wght@300..900&family=Pixelify+Sans:wght@400..700&family=Rubik+Wet+Paint&family=Updock&display=swap" rel="stylesheet">
+    <style>
+    section {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      opacity: 0; /* Initially hidden */
+      transform: translateY(50px); /* Initial position for animation */
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+
+    section.visible {
+      opacity: 1; /* Fully visible */
+      transform: translateY(0); /* Reset position */
+    }
+    </style>
+</head>
+<body>
+    <div class="head">
+        <header class="header" id="head" >
+            <div class="logo">
+                <a href="./index.html"><img src="./assets/logo.png" alt=""></a>
+            </div>
+
+            <div class="navSearch">
+                <form action="/search" method="GET">
+                    <input type="text" name="query" placeholder="Find Ride... " required>
+                    <span><i class="fas fa-search"></i></span>
+                    
+                </form>
+            </div>
+
+            <div class="navbar">
+                <nav>
+                    <ul>
+                        <li><a href="./index.html" id="home">Home</a></li>
+                        <li><a href="./cars.html" id="cars"  class="active">Cars</a></li>
+                        <li><a href="./about.html" id="about">About</a></li>
+                        <li><a href="./services.html" id="services">Services</a></li>
+                        <li><a href="./financing.html" id="financing">Financing</a></li>
+                        <li><a href="./contact.html" id="contact">Contact Us</a></li>
+                        <li><a href="./blog.html" id="blog">Blog</a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+
+            <div class="buttons">
+                <a href=""><button class="signup"><p>Sign up</p></button></a>
+                <a href=""><button class="login"><p>Log in</p></button></a>
+            </div>
+        </header>
+    </div>
+    <div class="wish">
+        <div class="wishlist-icon">
+            <a href="./wishlist">
+                <img src="./assets/wishlist.png" alt="">
+            </a> <!-- Heart character -->
+        </div>
+    </div>
+    <div class="carousel">
+        <div class="carousel-track">
+            <div class="carousel-slide active">
+                <main>
+                    <div class="herotext">
+                        <h1> <span>Drive</span> into the Future</h1>
+                        <p>Discover Your Next Car, Know Its True Value.</p>
+                    </div>
+                    <div class="mainimg">
+                        <img src="./assets/carousel1.png" alt="Car Image" class="1">
+                    </div>
+                </main>
+            </div>
+            <div class="carousel-slide">
+                <main>
+                    <div class="herotext">
+                        <h1> <span>Explore</span> New Horizons</h1>
+                        <p>Your Journey Starts with the Right Car</p>
+                    </div>
+                    <div class="mainimg">
+                        <img src="./assets/carousel2.png" alt="Car Image 2" class="2">
+                    </div>
+                </main>
+            </div>
+            <div class="carousel-slide">
+                <main>
+                    <div class="herotext">
+                        <h1> <span>Accelerate</span> Your Dreams</h1>
+                        <p>Find Cars That Match Your Style</p>
+                    </div>
+                    <div class="mainimg">
+                        <img src="./assets/carousel3.png" alt="Car Image 3" class="3">
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+    <section id="categories" class="category">
+        <h2>Research by type</h2>
+        <div class="repository">
+            <div class="research">
+                <div class="catRepo">
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/sedan.png" alt="">
+                            <h3>Sedans</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/Hatchbacks.png" alt="">
+                            <h3>Hatchbacks</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/SUVs.png" alt="">
+                            <h3>SUVs</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/Crossovers.png" alt="">
+                            <h3>Crossovers</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/coupe.png" alt="">
+                            <h3>Coupes</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/convertible.png" alt="">
+                            <h3>Convertibles</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/minivan.png" alt="">
+                            <h3>Minivans</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/pickup.png" alt="">
+                            <h3>Pickup Trucks</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/wagon.png" alt="">
+                            <h3>Wagons</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/sportscar.png" alt="">
+                            <h3>Sports Cars</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/luxury.png" alt="">
+                            <h3>Luxury Cars</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/electric.png" alt="">
+                            <h3>Electric Cars</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/hybrid.png" alt="">
+                            <h3>Hybrid Cars</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/supercar.png" alt="">
+                            <h3>Supercars</h3>
+                        </div>
+                    </a>
+                    <a href="#">
+                        <div class="repository">
+                            <img src="./assets/hypercar.png" alt="">
+                            <h3>Hypercars</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+    <section class="carF" id="carFeatured">
+        <div class="carftext">
+            <h1>CHOOSE YOUR CAR</h1>
+        </div>
+        <div class="featured">
+            <div class="featuredCard">
+                <div class="content">
+                    <h3>Masarati  Ghibli</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/carousel1.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>80,000  <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4> 580<span> Horsepower</span></h4>
+                        <p class="engine">Twin-Turbocharged V8 (Ghibli Trofeo)</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button id="green"><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+            <div class="featuredCard">
+                <div class="content">
+                    <h3> Chevrolet Traverse</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/chevrolet.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>34,520 <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4>310<span> Horsepower</span></h4>
+                        <p class="engine">A 3.6-liter V6 engine</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+            <div class="featuredCard">
+                <div class="content">
+                    <h3>Acura ZDX Type S</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/Acura.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>75,450 <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4>499 <span> Horsepower</span></h4>
+                        <p class="engine">All-electric with dual permanent-magnet AC synchronous motors</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+            <div class="featuredCard">
+                <div class="content">
+                    <h3>Hyundai Santa Fe</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/Hyundai.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>35,000 <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4>277 <span> Horsepower</span></h4>
+                        <p class="engine">2.5-liter turbocharged four-cylinder engine</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+            <div class="featuredCard">
+                <div class="content">
+                    <h3>Masarati  Ghibli</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/carousel1.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>80,000  <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4> 580<span> Horsepower</span></h4>
+                        <p class="engine">Twin-Turbocharged V8 (Ghibli Trofeo)</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+            <div class="featuredCard">
+                <div class="content">
+                    <h3> Chevrolet Traverse</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/chevrolet.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>34,520 <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4>310<span> Horsepower</span></h4>
+                        <p class="engine">A 3.6-liter V6 engine</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+            <div class="featuredCard">
+                <div class="content">
+                    <h3>Acura ZDX Type S</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/Acura.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>75,450 <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4>499 <span> Horsepower</span></h4>
+                        <p class="engine">All-electric with dual permanent-magnet AC synchronous motors</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+            <div class="featuredCard">
+                <div class="content">
+                    <h3>Hyundai Santa Fe</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/Hyundai.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>35,000 <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4>277 <span> Horsepower</span></h4>
+                        <p class="engine">2.5-liter turbocharged four-cylinder engine</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="media-item">
+        <iframe width="424" height="238" src="https://www.youtube.com/embed/Qfj4urMF8CU" title="Cybercab | The Future is Autonomous" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <iframe width="424" height="238" src="https://www.youtube.com/embed/l0TLgCZAwns" title="Lamborghini Temerario: You can&#39;t hide who you are" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <iframe width="424" height="238" src="https://www.youtube.com/embed/xnZggbD1Ses" title="Honda | “Unstoppable Dreams”" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <iframe width="1045" height="588" src="https://www.youtube.com/embed/AH3G4iLdtVc" title="WINNING AROUND THE WORLD 🏆🏎 | Ferrari 2024 Highlights ft. F1, Hypercar and GT3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <iframe width="424" height="238" src="https://www.youtube.com/embed/P6iw82PUrgM" title="Happy holidays, with Love. The Journey. | Mercedes-Benz" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <iframe  width="424" height="238" src="https://www.youtube.com/embed/JenNtWS3zQo" title="The Lexus TX: New Baby On Board | Lexus" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+ 
+    <section class="carF" id="carFeatured">
+        <div class="featured">
+            <div class="featuredCard">
+                <div class="content">
+                    <h3>Masarati  Ghibli</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/carousel1.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>80,000  <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4> 580<span> Horsepower</span></h4>
+                        <p class="engine">Twin-Turbocharged V8 (Ghibli Trofeo)</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button id="green"><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+            <div class="featuredCard">
+                <div class="content">
+                    <h3>Masarati  Ghibli</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/carousel1.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>80,000  <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4> 580<span> Horsepower</span></h4>
+                        <p class="engine">Twin-Turbocharged V8 (Ghibli Trofeo)</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button id="green"><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+            <div class="featuredCard">
+                <div class="content">
+                    <h3> Chevrolet Traverse</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/chevrolet.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>34,520 <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4>310<span> Horsepower</span></h4>
+                        <p class="engine">A 3.6-liter V6 engine</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+            <div class="featuredCard">
+                <div class="content">
+                    <h3>Acura ZDX Type S</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/Acura.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>75,450 <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4>499 <span> Horsepower</span></h4>
+                        <p class="engine">All-electric with dual permanent-magnet AC synchronous motors</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+     <section class="feat">
+               <div class="moving">
+    <div class="moving-track">
+       <div class="moving-slide active">
+                <div class="main">
+                    <img src="./assets/avent.jpg" alt="Lamborghini" loading="lazy">
+                    <div class="car-info">
+                        <h3>Lamborghini Aventador</h3>
+                        <p class="price">$400,000</p>
+                        <p>Year: 2017</p>
+                        <p>Top Speed:  217 mph</p>
+                        <p>Horsepower: 769 hp (Aventador SVJ)</p>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+  </div>
+       <div class="moving-slide ">
+                <div class="main">
+                    <img src="./assets/benz.jpg" alt="Benz" loading="lazy">
+                    <div class="car-info">
+                        <h3>Mercedes-Benz E-Class</h3>
+                        <p class="price">$85,000</p>
+                        <p>Year: 2023 </p>
+                        <p>Top Speed: Approximately 155 mph (250 km/h) </p>
+                        <p>Horsepower:  Approximately 375 hp</p>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+  </div>
+       <div class="moving-slide ">
+                <div class="main">
+                      <img src="./assets/cyberT.jpg" alt="Tesla" loading="lazy">
+                    <div class="car-info">
+                        <h3>Tesla Cybertruck </h3>
+                        <p class="price"> $69,900</p>
+                        <p>Year: 2022</p>
+                        <p>Top Speed: Approximately 210 km/h (130 mph) </p>
+                        <p>Horsepower: over 1,000 hp</p>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+  </div>
+    </div>
+  </div>
+ </section>
+
+    <section class="compare" id="comparedCar">
+        <div class="compCar">
+            <div class="compTest">
+                <h1>Compare popular vehicles</h1>
+            </div>
+
+            <div class="compCars">
+                <div class="compCard">
+                    <a href="">
+                        <img src="./assets/blacksedan.png" alt="">
+                        <p style="margin-top: 10px;">Compare sedans</p>
+                    </a>
+                </div>
+                <div class="compCard">
+                    <a href="">
+                        <img src="./assets/blackhatchback.png" alt="">
+                        <p>Compare hatchbacks</p>
+                    </a>
+                </div>
+                <div class="compCard">
+                    <a href="">
+                        <img src="./assets/blacksuv.png" alt="">
+                        <p style="margin-top: 10px;">Compare suvs</p>
+                    </a>
+                </div>
+                <div class="compCard">
+                    <a href="">
+                        <img src="./assets/blackcross.jpg" alt="">
+                        <p style="margin-top: 10px;">Compare crossovers</p>
+                    </a>
+                </div>
+                <div class="compCard">
+                    <a href="">
+                        <img src="./assets/blackcoupes.jpg" alt="">
+                        <p>Compare coupes</p>
+                    </a>
+                </div>
+                <div class="compCard">
+                    <a href="">
+                        <img src="./assets/blackcovert.jpg" alt="">
+                        <p>Compare convertibles</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+
+    <footer class="footer">
+        <div class="newsletter">
+            <div class="texts">
+                <h2 class="newsletter-title"><i class="fas fa-envelope"></i> Subscribe to our newsletter</h2>
+                <div class="form">
+                    <input type="text" placeholder="Enter your name">
+                    <input type="text" placeholder="Enter your email">
+                    <a href="" class="send"><button class="sendC"><i class="fas fa-paper-plane"></i></button></a>
+                </div>
+            </div>
+            <div class="car">
+                <img src="./assets/footer.png" alt="" loading="lazy">
+            </div>
+        </div>
+        
+        <div class="footer-container">
+            <div class="footer-section about">
+                <h3>About Us</h3>
+                <p>At Car Sales, we are dedicated to providing you with the best car buying experience. Our team is passionate about helping you find the perfect vehicle that fits your needs and budget.</p>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Cars</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h3>Contact Us</h3>
+                <p>Email: info@carsales.com</p>
+                <p>Phone: (123) 456-7890</p>
+                <p>Address: 123 Car St, Auto City, CA 90001</p>
+            </div>
+            <div class="footer-section social">
+                <h3>Follow Us</h3>
+                <a href="#"><i class="fab fa-facebook-square"></i></a>
+                <a href="#"><i class="fab fa-twitter-square"></i></a>
+                <a href="#"><i class="fab fa-instagram-square"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Car Sales. All rights reserved.</p>
+        </div>
+    </footer>
+<script src="./script.js"></script>
+<script src="./cars.js"></script>
+<script src="./feat-slide.js"></script>
+</body>
+</html>

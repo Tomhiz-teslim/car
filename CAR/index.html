@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage-Fantasycar</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./assets/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Aladin&family=Kablammo&family=Lobster&family=Merienda:wght@300..900&family=Pixelify+Sans:wght@400..700&family=Rubik+Wet+Paint&family=Updock&display=swap" rel="stylesheet">
+
+
+    <style>
+    section {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      opacity: 0; /* Initially hidden */
+      transform: translateY(50px); /* Initial position for animation */
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+
+    section.visible {
+      opacity: 1; /* Fully visible */
+      transform: translateY(0); /* Reset position */
+    }
+    </style>
+</head>
+<body>
+    
+   <div class="head">
+            <header class="header" id="head" >
+                <div class="logo">
+                    <a href="./index.html"><img src="./assets/logo.png" alt=""></a>
+                </div>
+
+                <div class="navSearch">
+                    <form action="/search" method="GET">
+                        <input type="text" name="query" placeholder="Find Ride... " required>
+                            <span><i class="fas fa-search"></i></span>
+                        </input>
+                        `
+                    </form>
+                </div>
+
+                <div class="navbar">
+                    <nav>
+                        <ul>
+                            <li><a href="./index.html" id="home" class="active">Home</a></li>
+                            <li><a href="./cars.html" id="cars">Cars</a></li>
+                            <li><a href="./about.html" id="about">About</a></li>
+                            <li><a href="./services.html" id="services">Services</a></li>
+                            <li><a href="./financing.html" id="financing">Financing</a></li>
+                            <li><a href="./contact.html" id="contact">Contact Us</a></li>
+                            <li><a href="./blog.html" id="blog">Blog</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                
+                <div class="buttons">
+                    <a href=""><button class="signup"><p>Sign up</p></button></a>
+                    <a href=""><button class="login"><p>Log in</p></button></a>
+                </div>
+            </header>
+    </div>
+
+
+    <div class="back">
+        <div class="zoom-image">
+            <img src="./assets/bmw.jpg"  alt="BMW car on display" loading="lazy">
+        </div>
+    </div>
+
+    <div class="wish">
+        <div class="wishlist-icon">
+            <a href="./wishlist">
+                <img src="./assets/wishlist.png" alt="">
+            </a> <!-- Heart character -->
+        </div>
+    </div>
+    
+    
+
+    <main>
+        <div class="searchBar">
+                <form action="/search" method="GET">
+                    <input type="text" name="query" placeholder="Find Your Fantasy Rides... " required>
+                    <span><i class="fas fa-search"></i></span>
+                </form>
+        </div>
+
+        <div class="maintext">
+            <h1><span> Welcome</span> to the World of Fantasy Rides</h1>
+            <h5>Unleash your imagination and dive into a <br>realm where cars are not just vehicles but dreams on wheels.</h5>
+            <a href=""><button><p>EXPLORE</p></button></a>
+        </div>`
+        
+    </main>
+
+    <section class="featured-models">
+        <div class="section-title">
+            <h2>Featured Models</h2>
+            <p><a href=""><span>Explore</span></a> our top models and find your next dream car.</p>
+          </div>
+            <div class="model-grid">
+                <div class="model-card">
+                    <img src="./assets/avent.jpg" alt="Lamborghini" loading="lazy">
+                    <div class="car-info">
+                        <h3>Lamborghini Aventador</h3>
+                        <p class="price">$400,000</p>
+                        <p>Year: 2017</p>
+                        <p>Top Speed:  217 mph</p>
+                        <p>Horsepower: 769 hp (Aventador SVJ)</p>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="model-grid">
+                <div class="model-card">
+                    <img src="./assets/benz.jpg" alt="Benz" loading="lazy">
+                    <div class="car-info">
+                        <h3>Mercedes-Benz E-Class</h3>
+                        <p class="price">$85,000</p>
+                        <p>Year: 2023 </p>
+                        <p>Top Speed: Approximately 155 mph (250 km/h) </p>
+                        <p>Horsepower:  Approximately 375 hp</p>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                    
+                </div>
+            </div>
+            <!-- <div class="model-grid">
+                <div class="model-card">
+                    <img src="./assets/masar.jpg" alt="Maserati">
+                    <div class="car-info">
+                        <h3>Novitec Maserati</h3>
+                        <p class="price">$450,000</p>
+                        <p>Year: 2023 </p>
+                        <p>Top Speed: Approximately 155 mph (250 km/h) </p>
+                        <p>Horsepower:  Approximately 375 hp</p>`
+                        <button class="details-btn">View Details</button>
+                    </div>
+                    
+                </div>
+            </div> -->
+            <div class="model-grid">
+                <div class="model-card">
+                    <img src="./assets/cyberT.jpg" alt="Tesla" loading="lazy">
+                    <div class="car-info">
+                        <h3>Tesla Cybertruck </h3>
+                        <p class="price"> $69,900</p>
+                        <p>Year: 2022</p>
+                        <p>Top Speed: Approximately 210 km/h (130 mph) </p>
+                        <p>Horsepower: over 1,000 hp</p>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                    
+                </div>
+            </div>
+          
+    </section>
+
+    
+    <section class="dreams-section" id="dreams">
+        <div class="dream">
+            <h1>NO DREAMS ARE TOO BIG HERE</h1>
+            <h4>We believe that cars are more than just vehicles; they’re <br>expressions of passion, freedom, and the <br>thrill of the journey.</h4>
+            <h4>At Car Fantasy, we believe that your car dreams are limitless. Whether you're seeking the thrill of speed, the elegance of luxury, or the power of adventure, the car of your dreams is waiting for you.
+                Your perfect ride is just a click away. Dive into a world where possibilities are endless, and your automotive fantasies come to life.</h4>
+        </div>
+        <div class="dream-car">
+            <img src="./assets/choice.png" alt="Lamborghini" loading="lazy">
+        </div>
+    </section>
+
+
+    <section class="special-offers">
+        <div class="container">
+          <h2>Special Offers & Promotions</h2>
+          <div class="offers">
+            <div class="offer-card">
+              <h3>Seasonal Discount</h3>
+              <p>Get <span class="highlight">15% off</span> on all SUVs this month!</p>
+              <a href="#" class="btn">View Deals</a>
+            </div>
+            <div class="offer-card">
+              <h3>Limited-Time Offer</h3>
+              <p>Enjoy <span class="highlight">0% APR</span> for 36 months on select vehicles!</p>
+              <a href="#" class="btn">Learn More</a>
+            </div>
+            <div class="offer-card">
+              <h3>Exclusive Trade-In Bonus</h3>
+              <p>Get up to <span class="highlight">$2,000</span> extra for your trade-in.</p>
+              <a href="#" class="btn">Get Started</a>
+            </div>
+          </div>
+        </div>
+    </section>
+
+
+    <section class="service-section" id="services">
+        <div class="servcon">
+           <div class="chText">
+            <h2>Why choose us</h2>
+            <p>At Fantasy Drive, we’re passionate about turning dreams into reality. Our mission is to provide a seamless and unforgettable journey for car enthusiasts, collectors, and everyday drivers.</p>
+           </div>
+            <div class="serve">
+                <i class="fas fa-car"></i>
+                <h6>New Cars</h6>
+                <p>We showcase brand-new cars with detailed descriptions, prices, and specifications.</p>
+            </div>
+            <div class="serve">
+                <i class="fas fa-exchange-alt"></i>
+                <h6>Car Comparison</h6>
+                <p>We provide a comparison tool that allows users to compare specifications, features, prices, and reviews of different car models.</p>
+            </div>
+            <div class="serve">
+                <i class="fas fa-dollar-sign"></i> 
+                <h6>Car Financing</h6>
+                <p>We offer financing options, including loans, leasing, and a loan calculator to estimate monthly payments based on interest rate, down payment, and loan term.</p>
+            </div>
+            <div class="serve">
+                <i class="fas fa-clock"></i> 
+                <h6> Booking Test Drives</h6>
+                <p>We let users schedule a test drive directly through the website by selecting a car, date, time, and location.</p>
+            </div>
+            <!-- <div class="serve">
+                <i class="fas fa-sync-alt"></i>
+                <h6>Trade-In or Sell My Car</h6>
+                <p>We provide a service where users can trade in or sell their current vehicle, with options to get an estimate of their car's value.</p>
+            </div>
+            <div class="serve">
+                <i class="fas fa-tools"></i>
+                <h6>Car Maintenance and Service</h6>
+                <p>We offer a section for booking vehicle services like oil changes, tire rotations, and inspections, with a maintenance history for registered users.</p>
+            </div> -->
+        </div>
+        <div class="servimg">
+           <div class="mech">
+            <img src="./assets/mechanic.jpeg" alt="" loading="lazy">
+           </div>
+            <div class="othImages">
+                <img src="./assets/carfinan.jpg" alt="" loading="lazy">
+                <img src="./assets/carcomp.jpg" alt="" loading="lazy">
+                <img src="./assets/lambo.jpg" alt="" loading="lazy">
+            </div>
+        </div>
+        
+    </section>
+
+     
+    <div class="testimonial-section">
+        <div class="testimonial-container">
+          <div class="testimonial-slide active">
+            <img src="./assets/person-1.png" alt="Customer 1" class="testimonial-img" loading="lazy">
+            <p class="testimonial-text">"I love my new car! The process was smooth, and the team was fantastic. Highly recommend!"</p>
+            <h3 class="testimonial-name">- John Doe</h3>
+          </div>
+          <div class="testimonial-slide">
+            <img src="car2.jpg" alt="Customer 2" class="testimonial-img " loading="lazy">
+            <p class="testimonial-text">"This dealership offers the best cars at unbeatable prices. I'm thrilled with my purchase!"</p>
+            <h3 class="testimonial-name">- Jane Smith</h3>
+          </div>
+          <div class="testimonial-slide">
+            <img src="car3.jpg" alt="Customer 3" class="testimonial-img" loading="lazy">
+            <p class="testimonial-text">"Great service and an amazing selection of cars. I'll definitely come back for my next car!"</p>
+            <h3 class="testimonial-name">- Mike Johnson</h3>
+          </div>
+          <button class="testimonial-prev" id="but">&#8249;</button>
+          <button class="testimonial-next" id="but">&#8250;</button>
+        </div>
+    </div>
+
+    <section class="carousel-container">
+    <h2 style="color: #fff;">Our Luxury Partners</h2>
+    <div class="carousel" id="carousel">
+      <div class="logo-slide">
+        <img src="assets/me.png" alt="Mercedes">
+        <img src="assets/BM.png" alt="BMW">
+        <img src="assets/AU.png" alt="Audi">
+        <img src="assets/le.png" alt="Lexus">
+        <img src="assets/TE.png" alt="Tesla">
+        <img src="assets/fe.png" alt="Ferrari">
+        <img src="assets/la.png" alt="Lamborghini">
+        <img src="assets/ro.png" alt="Rolls Royce">
+        <!-- repeat to loop smoothly -->
+        <img src="assets/me.png" alt="Mercedes">
+        <img src="assets/BM.png" alt="BMW">
+        <img src="assets/AU.png" alt="Audi">
+      </div>
+    </div>
+  </section>
+
+    <section id="blog" class="blog-section">
+        <h2 class="blog-title">Latest News & Blogs</h2>
+        <div class="blogColumn">
+            <div class="blog-container">
+                <!-- {% for blog in blogs %} -->
+                <div class="blog-card">
+                  <img src="./assets/avent.jpg" alt="" class="blog-image" loading="lazy">
+                  <div class="blog-content">
+                    <h3 class="blog-title-card">Ddzfcvh</h3>
+                   <p class="blog-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus nulla aliquam omnis magnam laborum voluptas quos atque magni dolor, numquam possimus excepturi odit eum pariatur! Debitis neque provident placeat ullam!</p> <!-- {{ blog.description|truncatewords:20 }} -->
+                    <a href="" class="read-more">Read More</a>
+                  </div>
+                </div>
+                <!-- {% endfor %} -->
+              </div>
+            <div class="blog-container">
+                <!-- {% for blog in blogs %} -->
+                <div class="blog-card">
+                  <img src="./assets/avent.jpg" alt="" class="blog-image" loading="lazy">
+                  <div class="blog-content">
+                    <h3 class="blog-title-card">Ddzfcvh</h3>
+                   <p class="blog-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus nulla aliquam omnis magnam laborum voluptas quos atque magni dolor, numquam possimus excepturi odit eum pariatur! Debitis neque provident placeat ullam!</p> <!-- {{ blog.description|truncatewords:20 }} -->
+                    <a href="" class="read-more">Read More</a>
+                  </div>
+                </div>
+                <!-- {% endfor %} -->
+              </div>
+            <div class="blog-container">
+                <!-- {% for blog in blogs %} -->
+                <div class="blog-card">
+                  <img src="./assets/avent.jpg" alt="" class="blog-image" loading="lazy">
+                  <div class="blog-content">
+                    <h3 class="blog-title-card">Ddzfcvh</h3>
+                   <p class="blog-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus nulla aliquam omnis magnam laborum voluptas quos atque magni dolor, numquam possimus excepturi odit eum pariatur! Debitis neque provident placeat ullam!</p> <!-- {{ blog.description|truncatewords:20 }} -->
+                    <a href="" class="read-more">Read More</a>
+                  </div>
+                </div>
+                <!-- {% endfor %} -->
+              </div>
+             
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="newsletter">
+            <div class="texts">
+                <h2 class="newsletter-title"><i class="fas fa-envelope"></i> Subscribe to our newsletter</h2>
+                <div class="form">
+                    <input type="text" placeholder="Enter your name">
+                    <input type="text" placeholder="Enter your email">
+                    <a href="" class="send"><button class="sendC"><i class="fas fa-paper-plane"></i></button></a>
+                </div>
+            </div>
+            <div class="car">
+                <img src="./assets/footer.png" alt="" loading="lazy">
+            </div>
+        </div>
+        
+        <div class="footer-container">
+            <div class="footer-section about">
+                <h3>About Us</h3>
+                <p>At Car Sales, we are dedicated to providing you with the best car buying experience. Our team is passionate about helping you find the perfect vehicle that fits your needs and budget.</p>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Cars</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h3>Contact Us</h3>
+                <p>Email: info@carsales.com</p>
+                <p>Phone: (123) 456-7890</p>
+                <p>Address: 123 Car St, Auto City, CA 90001</p>
+            </div>
+            <div class="footer-section social">
+                <h3>Follow Us</h3>
+                <a href="#"><i class="fab fa-facebook-square"></i></a>
+                <a href="#"><i class="fab fa-twitter-square"></i></a>
+                <a href="#"><i class="fab fa-instagram-square"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Car Sales. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="./script.js"></script>
+</body>
+</html>

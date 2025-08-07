@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service-Fantasycar</title>
+    <link rel="stylesheet" href="./service.css">
+    <link rel="shortcut icon" href="./assets/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Aladin&family=Kablammo&family=Lobster&family=Merienda:wght@300..900&family=Pixelify+Sans:wght@400..700&family=Rubik+Wet+Paint&family=Updock&display=swap" rel="stylesheet">
+    <style>
+    section {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      opacity: 0; /* Initially hidden */
+      transform: translateY(50px); /* Initial position for animation */
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+
+    section.visible {
+      opacity: 1; /* Fully visible */
+      transform: translateY(0); /* Reset position */
+    }
+    </style>
+</head>
+<body>
+    <div class="head">
+        <header class="header" id="head" >
+            <div class="logo">
+                <a href="./index.html"><img src="./assets/logo.png" alt=""></a>
+            </div>
+
+            <div class="navSearch">
+                <form action="/search" method="GET">
+                    <input type="text" name="query" placeholder="Find Ride... " required>
+                    <span><i class="fas fa-search"></i></span>
+                    
+                </form>
+            </div>
+
+            <div class="navbar">
+                <nav>
+                    <ul>
+                        <li><a href="./index.html" id="home">Home</a></li>
+                        <li><a href="./cars.html" id="cars" >Cars</a></li>
+                        <li><a href="./about.html" id="about">About</a></li>
+                        <li><a href="./services.html" id="services"  class="active">Services</a></li>
+                        <li><a href="./financing.html" id="financing">Financing</a></li>
+                        <li><a href="./contact.html" id="contact">Contact Us</a></li>
+                        <li><a href="./blog.html" id="blog">Blog</a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+
+            <div class="buttons">
+                <a href=""><button class="signup"><p>Sign up</p></button></a>
+                <a href=""><button class="login"><p>Log in</p></button></a>
+            </div>
+        </header>
+    </div>
+
+    <div class="wish">
+        <div class="wishlist-icon">
+            <a href="./wishlist">
+                <img src="./assets/wishlist.png" alt="">
+            </a> <!-- Heart character -->
+        </div>
+    </div>
+
+    <div class="carousel">
+        <div class="carousel-track">
+            <div class="carousel-slide active">
+                <main>
+                    <div class="herotext">
+                        <h1> <span>Experience</span> Unmatched Performance</h1>
+                        <p>Top-Tier Cars, Tailored Just for You</p>
+                    </div>
+                    <div class="mainimg">
+                        <img src="./assets/redsedans.png" alt="Car Image" class="1">
+                    </div>
+                </main>
+            </div>
+            <div class="carousel-slide">
+                <main>
+                    <div class="herotext">
+                        <h1><span>Navigate</span> with Confidence</h1>
+                        <p><p>Reliable Vehicles for Every Journey</p></p>
+                    </div>
+                    <div class="mainimg">
+                        <img src="./assets/electric.png" alt="Car Image 2" class="2">
+                    </div>
+                </main>
+            </div>
+            <div class="carousel-slide">
+                <main>
+                    <div class="herotext">
+                        <h1> <span>Unleash</span> the Power</h1>
+                        <p>Drive Boldly with Cars That Inspire</p>
+                    </div>
+                    <div class="mainimg">
+                        <img src="./assets/wagon.png" alt="Car Image 3" class="3">
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+    <div class="herosection">
+        <div class="maintext">
+            <h1><span> Welcome</span> to the World of Fantasy Rides</h1>
+            <h5>Unleash your imagination and dive into a <br>realm where cars are not just vehicles but dreams on wheels.</h5>
+            <a href=""><button><p>EXPLORE</p></button></a>
+        </div>
+    </div>
+
+    <section class="serviceIC" id="serviceICON">
+        <div class="servcon">
+             <div class="serve">
+                 <i class="fas fa-car"></i>
+                 <h6>New Cars</h6>
+                 <p>We showcase brand-new cars with detailed descriptions, prices, and specifications.</p>
+             </div>
+             <div class="serve">
+                 <i class="fas fa-exchange-alt"></i>
+                 <h6>Car Comparison</h6>
+                 <p>We provide a comparison tool that allows users to compare specifications, features, prices, and reviews of different car models.</p>
+             </div>
+             <div class="serve">
+                 <i class="fas fa-dollar-sign"></i> 
+                 <h6>Car Financing</h6>
+                 <p>We offer financing options, including loans, leasing, and a loan calculator to estimate monthly payments based on interest rate, down payment, and loan term.</p>
+             </div>
+             <div class="serve">
+                 <i class="fas fa-clock"></i> 
+                 <h6> Booking Test Drives</h6>
+                 <p>We let users schedule a test drive directly through the website by selecting a car, date, time, and location.</p>
+             </div>
+                <div class="serve">
+                    <i class="fas fa-sync-alt"></i>
+                    <h6>Trade-In or Sell My Car</h6>
+                    <p>We provide a service where users can trade in or sell their current vehicle, with options to get an estimate of their car's value.</p>
+                </div>
+             <div class="serve">
+                 <i class="fas fa-tools"></i>
+                 <h6>Car Maintenance and Service</h6>
+                 <p>We offer a section for booking vehicle services like oil changes, tire rotations, and inspections, with a maintenance history for registered users.</p>
+             </div> 
+             <div class="serve">
+                <i class="fas fa-shield-alt"></i>
+                <h6>Car Insurance</h6>
+                <p>We provide a platform for users to explore and compare insurance options, offering tailored coverage plans to suit different needs and budgets.</p>
+             </div> 
+             <div class="serve">
+                <i class="fas fa-folder-open"></i>
+                <h6>Vehicle Reports</h6>
+                <p>Access detailed reports on vehicle history, including ownership records, accident history, and service logs, helping you make informed decisions when buying or selling a car.</p>
+             </div>              
+        </div>
+    </section>
+
+    <section class="carF" id="carFeatured">
+        <div class="featured">
+            <div class="featuredCard">
+                <div class="content">
+                    <h3>Masarati  Ghibli</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/carousel1.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>80,000  <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4> 580<span> Horsepower</span></h4>
+                        <p class="engine">Twin-Turbocharged V8 (Ghibli Trofeo)</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button id="green"><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+            <div class="featuredCard">
+                <div class="content">
+                    <h3>Masarati  Ghibli</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/carousel1.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>80,000  <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4> 580<span> Horsepower</span></h4>
+                        <p class="engine">Twin-Turbocharged V8 (Ghibli Trofeo)</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button id="green"><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+            <div class="featuredCard">
+                <div class="content">
+                    <h3> Chevrolet Traverse</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/chevrolet.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>34,520 <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4>310<span> Horsepower</span></h4>
+                        <p class="engine">A 3.6-liter V6 engine</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+            <div class="featuredCard">
+                <div class="content">
+                    <h3>Acura ZDX Type S</h3>
+                    <div class="contbut">
+                        <button><p>Make an Offer</p></button>
+                        <button><p>View details</p></button>
+                    </div>
+                </div>
+                <div class="carimg">
+                    <img src="./assets/Acura.png" alt="">
+                </div>
+                <div class="details">
+                    <h4>75,450 <span>$Total Price</span></h4>
+                    <div class="power">
+                        <h4>499 <span> Horsepower</span></h4>
+                        <p class="engine">All-electric with dual permanent-magnet AC synchronous motors</p>
+                    </div>
+                    <div class="opt">
+                        <button class="wishlist"><i class="fas fa-heart"></i></button>
+                        <button class="contact"><i class="fas fa-headset"></i></button>
+                        <button><p>Schedule a Test Drive</p></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+     <section class="booking-form">
+    <h2>Book a Service</h2>
+    <form id="serviceForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <select required>
+        <option value="">Select a Service</option>
+        <option value="oil">Purchase New Cars</option>
+        <option value="brake"> Booking Test Drives</option>
+        <option value="wash">Car Insurance</option>
+        <option value="battery">Sell My Car</option>
+      </select>
+      <input type="date" required>
+      <textarea placeholder="Additional Notes..."></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+    <div class="testimonial-section">
+        <div class="testimonial-container">
+          <div class="testimonial-slide active">
+            <img src="./assets/person-1.png" alt="Customer 1" class="testimonial-img" loading="lazy">
+            <p class="testimonial-text">"I love my new car! The process was smooth, and the team was fantastic. Highly recommend!"</p>
+            <h3 class="testimonial-name">- John Doe</h3>
+          </div>
+          <div class="testimonial-slide">
+            <img src="./assets/person_2.jpg" alt="Customer 2" class="testimonial-img " loading="lazy">
+            <p class="testimonial-text">"This dealership offers the best cars at unbeatable prices. I'm thrilled with my purchase!"</p>
+            <h3 class="testimonial-name">- Jane Smith</h3>
+          </div>
+          <div class="testimonial-slide">
+            <img src="./assets/person_3.jpg" alt="Customer 3" class="testimonial-img" loading="lazy">
+            <p class="testimonial-text">"Great service and an amazing selection of cars. I'll definitely come back for my next car!"</p>
+            <h3 class="testimonial-name">- Mike Johnson</h3>
+          </div>
+          <button class="testimonial-prev" id="but">&#8249;</button>
+          <button class="testimonial-next" id="but">&#8250;</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="newsletter">
+            <div class="texts">
+                <h2 class="newsletter-title"><i class="fas fa-envelope"></i> Subscribe to our newsletter</h2>
+                <div class="form">
+                    <input type="text" placeholder="Enter your name">
+                    <input type="text" placeholder="Enter your email">
+                    <a href="" class="send"><button class="sendC"><i class="fas fa-paper-plane"></i></button></a>
+                </div>
+            </div>
+            <div class="car">
+                <img src="./assets/footer.png" alt="" loading="lazy">
+            </div>
+        </div>
+        
+        <div class="footer-container">
+            <div class="footer-section about">
+                <h3>About Us</h3>
+                <p>At Car Sales, we are dedicated to providing you with the best car buying experience. Our team is passionate about helping you find the perfect vehicle that fits your needs and budget.</p>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Cars</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h3>Contact Us</h3>
+                <p>Email: info@carsales.com</p>
+                <p>Phone: (123) 456-7890</p>
+                <p>Address: 123 Car St, Auto City, CA 90001</p>
+            </div>
+            <div class="footer-section social">
+                <h3>Follow Us</h3>
+                <a href="#"><i class="fab fa-facebook-square"></i></a>
+                <a href="#"><i class="fab fa-twitter-square"></i></a>
+                <a href="#"><i class="fab fa-instagram-square"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Car Sales. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="./script.js"></script>
+    <script src="./cars.js"></script>
+</body>
+</html>

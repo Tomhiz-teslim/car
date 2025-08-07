@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" href="./assets/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="./about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+    section {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 10px;
+      opacity: 0; /* Initially hidden */
+      transform: translateY(50px); /* Initial position for animation */
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+      
+    }
+
+    section.visible {
+      opacity: 1; /* Fully visible */
+      transform: translateY(0); /* Reset position */
+    }
+    </style>
+</head>
+<body>
+    <div class="head">
+        <header class="header" id="head" >
+            <div class="logo">
+                <a href="./index.html"><img src="./assets/logo.png" alt=""></a>
+            </div>
+
+            <div class="navSearch">
+                <form action="/search" method="GET">
+                    <input type="text" name="query" placeholder="Find Ride... " required>
+                    <span><i class="fas fa-search"></i></span>
+                    
+                </form>
+            </div>
+
+            <div class="navbar">
+                <nav>
+                    <ul>
+                        <li><a href="./index.html" id="home">Home</a></li>
+                        <li><a href="./cars.html" id="cars" >Cars</a></li>
+                        <li><a href="./about.html" id="about"  class="active">About</a></li>
+                        <li><a href="./services.html" id="services">Services</a></li>
+                        <li><a href="./financing.html" id="financing">Financing</a></li>
+                        <li><a href="./contact.html" id="contact">Contact Us</a></li>
+                        <li><a href="./blog.html" id="blog">Blog</a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+
+            <div class="buttons">
+                <a href=""><button class="signup"><p>Sign up</p></button></a>
+                <a href=""><button class="login"><p>Log in</p></button></a>
+            </div>
+        </header>
+    </div>
+    <div class="wish">
+        <div class="wishlist-icon">
+            <a href="./wishlist">
+                <img src="./assets/wishlist.png" alt="">
+            </a> <!-- Heart character -->
+        </div>
+    </div>
+
+    <div class="back">
+        <div class="zoom-image">
+            <img src="./assets/aboutback.webp"  alt="BMW car on display" loading="lazy">
+        </div>
+    </div>
+
+    <main>
+        <div class="maintext">
+            <h1>About<span> us</span></h1>
+            <h5>Fantasy Car is dedicated to offering eco-friendly solutions without compromising on style or performance. Let’s drive toward sustainability together.</h5>
+            <a href=""><button><p>Shop Now</p></button></a>
+        </div>
+    </main>
+
+    <section class="service-section" id="services">
+        <div class="servcon">
+           <div class="chText">
+            <h2>Why choose us</h2>
+            <p>At Fantasy Drive, we’re passionate about turning dreams into reality. Our mission is to provide a seamless and unforgettable journey for car enthusiasts, collectors, and everyday drivers.</p>
+           </div>
+            <div class="serve">
+                <i class="fas fa-car"></i>
+                <h6>New Cars</h6>
+                <p>We showcase brand-new cars with detailed descriptions, prices, and specifications.</p>
+            </div>
+            <div class="serve">
+                <i class="fas fa-exchange-alt"></i>
+                <h6>Car Comparison</h6>
+                <p>We provide a comparison tool that allows users to compare specifications, features, prices, and reviews of different car models.</p>
+            </div>
+            <div class="serve">
+                <i class="fas fa-dollar-sign"></i> 
+                <h6>Car Financing</h6>
+                <p>We offer financing options, including loans, leasing, and a loan calculator to estimate monthly payments based on interest rate, down payment, and loan term.</p>
+            </div>
+            <div class="serve">
+                <i class="fas fa-clock"></i> 
+                <h6> Booking Test Drives</h6>
+                <p>We let users schedule a test drive directly through the website by selecting a car, date, time, and location.</p>
+            </div>
+            <!-- <div class="serve">
+                <i class="fas fa-sync-alt"></i>
+                <h6>Trade-In or Sell My Car</h6>
+                <p>We provide a service where users can trade in or sell their current vehicle, with options to get an estimate of their car's value.</p>
+            </div>
+            <div class="serve">
+                <i class="fas fa-tools"></i>
+                <h6>Car Maintenance and Service</h6>
+                <p>We offer a section for booking vehicle services like oil changes, tire rotations, and inspections, with a maintenance history for registered users.</p>
+            </div> -->
+        </div>
+
+        <div class="servimg">
+           <div class="mech">
+            <img src="./assets/mechanic.jpeg" alt="" loading="lazy">
+           </div>
+            <div class="othImages">
+                <img src="./assets/carfinan.jpg" alt="" loading="lazy">
+                <img src="./assets/carcomp.jpg" alt="" loading="lazy">
+                <img src="./assets/lambo.jpg" alt="" loading="lazy">
+            </div>
+        </div>
+        
+    </section>
+
+
+    <section class="special-offers">
+        <div class="container">
+          <h2>Special Offers & Promotions</h2>
+          <div class="offers">
+            <div class="offer-card">
+              <h3>Seasonal Discount</h3>
+              <p>Get <span class="highlight">15% off</span> on all SUVs this month!</p>
+              <a href="#" class="btn">View Deals</a>
+            </div>
+            <div class="offer-card">
+              <h3>Limited-Time Offer</h3>
+              <p>Enjoy <span class="highlight">0% APR</span> for 36 months on select vehicles!</p>
+              <a href="#" class="btn">Learn More</a>
+            </div>
+            <div class="offer-card">
+              <h3>Exclusive Trade-In Bonus</h3>
+              <p>Get up to <span class="highlight">$2,000</span> extra for your trade-in.</p>
+              <a href="#" class="btn">Get Started</a>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <section class="team">
+        <h2>Our Team</h2>
+        <div class="teamCont">
+            <div class="teamCard">
+                <img src="./assets/person_1.jpg" alt="">
+                <h3>Lawson Arnold</h3>
+                <p>CEO, Founder, Atty.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati tenetur labore ipsa reprehenderit quaerat excepturi molestiae cumque, ex, mollitia, earum repellendus iste ipsam impedit placeat dolor eaque sunt exercitationem nihil!</p>
+            </div>
+            <div class="teamCard">
+                <img src="./assets/person_2.jpg" alt="">
+                <h3>Jeremy Walker</h3>
+                <p>CEO, Founder, Atty.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati tenetur labore ipsa reprehenderit quaerat excepturi molestiae cumque, ex, mollitia, earum repellendus iste ipsam impedit placeat dolor eaque sunt exercitationem nihil!</p>
+            </div>
+            <div class="teamCard">
+                <img src="./assets/person_3.jpg" alt="">
+                <h3>Patrik White</h3>
+                <p>CEO, Founder, Atty.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati tenetur labore ipsa reprehenderit quaerat excepturi molestiae cumque, ex, mollitia, earum repellendus iste ipsam impedit placeat dolor eaque sunt exercitationem nihil!</p>
+            </div>
+            <div class="teamCard">
+                <img src="./assets/person_4.jpg" alt="">
+                <h3>Kathryn Ryan</h3>
+                <p>CEO, Founder, Atty.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati tenetur labore ipsa reprehenderit quaerat excepturi molestiae cumque, ex, mollitia, earum repellendus iste ipsam impedit placeat dolor eaque sunt exercitationem nihil!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-values">
+        <div class="container">
+          <h2>Our Core Values</h2>
+          <p>At Fantasy Car, we are driven by our commitment to excellence and customer satisfaction. Here are the values that guide us:</p>
+          <div class="values-grid">
+            <div class="value-item">
+              <h3>Customer-Centric Approach</h3>
+              <p>We put our customers first, ensuring every interaction is tailored to meet your unique needs.</p>
+            </div>
+            <div class="value-item">
+              <h3>Transparency</h3>
+              <p>We believe in fair pricing and honest communication, building trust with every transaction.</p>
+            </div>
+            <div class="value-item">
+              <h3>Sustainability</h3>
+              <p>We are committed to eco-friendly practices and offering a range of electric and hybrid vehicles.</p>
+            </div>
+          </div>
+        </div>
+    </section>
+
+     <section class="carousel-container">
+    <h2 style="color: #fff;">Our Luxury Partners</h2>
+    <div class="carousel" id="carousel">
+      <div class="logo-slide">
+        <img src="assets/me.png" alt="Mercedes">
+        <img src="assets/BM.png" alt="BMW">
+        <img src="assets/AU.png" alt="Audi">
+        <img src="assets/le.png" alt="Lexus">
+        <img src="assets/TE.png" alt="Tesla">
+        <img src="assets/fe.png" alt="Ferrari">
+        <img src="assets/la.png" alt="Lamborghini">
+        <img src="assets/ro.png" alt="Rolls Royce">
+        <!-- repeat to loop smoothly -->
+        <img src="assets/me.png" alt="Mercedes">
+        <img src="assets/BM.png" alt="BMW">
+        <img src="assets/AU.png" alt="Audi">
+      </div>
+    </div>
+  </section>
+
+
+       
+    <div class="testimonial-section">
+        <div class="testimonial-container">
+          <div class="testimonial-slide active">
+            <img src="./assets/person-1.png" alt="Customer 1" class="testimonial-img" loading="lazy">
+            <p class="testimonial-text">"I love my new car! The process was smooth, and the team was fantastic. Highly recommend!"</p>
+            <h3 class="testimonial-name">- Aya Doe</h3>
+          </div>
+          <div class="testimonial-slide">
+            <img src="./assets/person_4.jpg" alt="Customer 2" class="testimonial-img " loading="lazy">
+            <p class="testimonial-text">"This dealership offers the best cars at unbeatable prices. I'm thrilled with my purchase!"</p>
+            <h3 class="testimonial-name">- Jane Smith</h3>
+          </div>
+          <div class="testimonial-slide">
+            <img src="./assets/person_2.jpg" alt="Customer 3" class="testimonial-img" loading="lazy">
+            <p class="testimonial-text">"Great service and an amazing selection of cars. I'll definitely come back for my next car!"</p>
+            <h3 class="testimonial-name">- Mike Johnson</h3>
+          </div>
+          <button class="testimonial-prev" id="but">&#8249;</button>
+          <button class="testimonial-next" id="but">&#8250;</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="newsletter">
+            <div class="texts">
+                <h2 class="newsletter-title"><i class="fas fa-envelope"></i> Subscribe to our newsletter</h2>
+                <div class="form">
+                    <input type="text" placeholder="Enter your name">
+                    <input type="text" placeholder="Enter your email">
+                    <a href="" class="send"><button class="sendC"><i class="fas fa-paper-plane"></i></button></a>
+                </div>
+            </div>
+            <div class="car">
+                <img src="./assets/footer.png" alt="" loading="lazy">
+            </div>
+        </div>
+        
+        <div class="footer-container">
+            <div class="footer-section about">
+                <h3>About Us</h3>
+                <p>At Car Sales, we are dedicated to providing you with the best car buying experience. Our team is passionate about helping you find the perfect vehicle that fits your needs and budget.</p>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Cars</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h3>Contact Us</h3>
+                <p>Email: info@carsales.com</p>
+                <p>Phone: (123) 456-7890</p>
+                <p>Address: 123 Car St, Auto City, CA 90001</p>
+            </div>
+            <div class="footer-section social">
+                <h3>Follow Us</h3>
+                <a href="#"><i class="fab fa-facebook-square"></i></a>
+                <a href="#"><i class="fab fa-twitter-square"></i></a>
+                <a href="#"><i class="fab fa-instagram-square"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Car Sales. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+    <script src="./script.js"></script>
+</body>
+</html>

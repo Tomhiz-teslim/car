@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance-fantasycar</title>
+    <link rel="stylesheet" href="./financing.css">
+    <style>
+    section {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      opacity: 0; /* Initially hidden */
+      transform: translateY(50px); /* Initial position for animation */
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+
+    section.visible {
+      opacity: 1; /* Fully visible */
+      transform: translateY(0); /* Reset position */
+    }
+    </style>
+</head>
+<body>
+    <div class="head">
+        <header class="header" id="head" >
+            <div class="logo">
+                <a href="./index.html"><img src="./assets/logo.png" alt=""></a>
+            </div>
+
+            <div class="navSearch">
+                <form action="/search" method="GET">
+                    <input type="text" name="query" placeholder="Find Ride... " required>
+                    <span><i class="fas fa-search"></i></span>
+                    
+                </form>
+            </div>
+
+            <div class="navbar">
+                <nav>
+                    <ul>
+                        <li><a href="./index.html" id="home">Home</a></li>
+                        <li><a href="./cars.html" id="cars" >Cars</a></li>
+                        <li><a href="./about.html" id="about" >About</a></li>
+                        <li><a href="./services.html" id="services">Services</a></li>
+                        <li><a href="./financing.html" id="financing"  class="active">Financing</a></li>
+                        <li><a href="./contact.html" id="contact">Contact Us</a></li>
+                        <li><a href="./blog.html" id="blog">Blog</a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+
+            <div class="buttons">
+                <a href=""><button class="signup"><p>Sign up</p></button></a>
+                <a href=""><button class="login"><p>Log in</p></button></a>
+            </div>
+        </header>
+    </div>
+
+    <div class="back">
+        <div class="zoom-image">
+            <img src="./assets/finB.jpg"  alt="BMW car on display" loading="lazy">
+        </div>
+    </div>
+
+    <div class="wish">
+        <div class="wishlist-icon">
+            <a href="./wishlist">
+                <img src="./assets/wishlist.png" alt="">
+            </a> <!-- Heart character -->
+        </div>
+    </div>
+
+      <main>
+        <div class="maintext">
+            <h1>Drive Now, <span>Pay Later</span></h1>
+            <h5>Explore our flexible car financing options, tailored to suit your lifestyle, budget, and driving needs making your dream car more accessible than ever.</h5>
+            <a href=""><button><p>Get Started</p></button></a>
+        </div>
+    </main>
+
+     <section class="features">
+    <div class="feature">
+      🚗 <h3>Flexible Plans</h3>
+      <p>Choose repayment terms from 6 to 60 months.</p>
+    </div>
+    <div class="feature">
+      💸 <h3>Low Interest Rates</h3>
+      <p>Starting from just 6% annually.</p>
+    </div>
+    <div class="feature">
+      ⚡ <h3>Instant Approval</h3>
+      <p>Most applications approved within 24 hours.</p>
+    </div>
+  </section>
+
+
+      <section class="financing-options">
+    <h2>Available Financing Plans</h2>
+   <div class="cards">
+  <div class="card">
+    <h3>Low Monthly Plan</h3>
+    <p>Perfect for everyday drivers who prefer manageable monthly payments.</p>
+    <ul>
+      <li>10% Down Payment</li>
+      <li>Up to 48 Months Term</li>
+      <li>Competitive Interest Rates</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Zero Down Plan</h3>
+    <p>Buy your car today without any upfront payment. Subject to credit approval.</p>
+    <ul>
+      <li>0% Down Payment</li>
+      <li>Flexible Repayment Options</li>
+      <li>No Hidden Fees</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>First-Time Buyer</h3>
+    <p>Ideal for students or young professionals buying their first vehicle.</p>
+    <ul>
+      <li>Low Credit-Friendly</li>
+      <li>Fast Approval Process</li>
+      <li>Supportive Advisors</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Luxury Auto Loan</h3>
+    <p>Exclusive loans tailored for luxury or high-end vehicles.</p>
+    <ul>
+      <li>Premium Support</li>
+      <li>Up to 72 Months Term</li>
+      <li>Lower APR for Qualifying Buyers</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Business Fleet Finance</h3>
+    <p>Designed for companies looking to finance multiple vehicles.</p>
+    <ul>
+      <li>Bulk Purchase Discounts</li>
+      <li>Tax-Deductible Options</li>
+      <li>Custom Repayment Plans</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Trade-in Upgrade Plan</h3>
+    <p>Use your old car as a down payment for a newer model.</p>
+    <ul>
+      <li>Fair Vehicle Evaluation</li>
+      <li>Reduced Initial Cost</li>
+      <li>Quick Trade-in Process</li>
+    </ul>
+  </div>
+</div>
+  </section>
+
+  <section class="why-finance">
+    <h2>Why Finance with Fantasy Car?</h2>
+    <ul class="benefits">
+      <li>✔ No hidden fees or early payment penalties</li>
+      <li>✔ Personalized payment plans tailored to your income</li>
+      <li>✔ Partnered with trusted local and national banks</li>
+      <li>✔ Approval in less than 24 hours</li>
+    </ul>
+  </section>
+
+   <section class="cta">
+    <h2>Ready to Drive?</h2>
+    <p>Contact our finance team to get pre-approved or ask questions about your financing options.</p>
+    <a href="contact.html" class="btn">Contact Finance Team</a>
+  </section>
+
+    <section class="special-offers">
+        <div class="container">
+          <h2>Special Offers & Promotions</h2>
+          <div class="offers">
+            <div class="offer-card">
+              <h3>Seasonal Discount</h3>
+              <p>Get <span class="highlight">15% off</span> on all SUVs this month!</p>
+              <a href="#" class="btn">View Deals</a>
+            </div>
+            <div class="offer-card">
+              <h3>Limited-Time Offer</h3>
+              <p>Enjoy <span class="highlight">0% APR</span> for 36 months on select vehicles!</p>
+              <a href="#" class="btn">Learn More</a>
+            </div>
+            <div class="offer-card">
+              <h3>Exclusive Trade-In Bonus</h3>
+              <p>Get up to <span class="highlight">$2,000</span> extra for your trade-in.</p>
+              <a href="#" class="btn">Get Started</a>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="newsletter">
+            <div class="texts">
+                <h2 class="newsletter-title"><i class="fas fa-envelope"></i> Subscribe to our newsletter</h2>
+                <div class="form">
+                    <input type="text" placeholder="Enter your name">
+                    <input type="text" placeholder="Enter your email">
+                    <a href="" class="send"><button class="sendC"><i class="fas fa-paper-plane"></i></button></a>
+                </div>
+            </div>
+            <div class="car">
+                <img src="./assets/footer.png" alt="" loading="lazy">
+            </div>
+        </div>
+        
+        <div class="footer-container">
+            <div class="footer-section about">
+                <h3>About Us</h3>
+                <p>At Car Sales, we are dedicated to providing you with the best car buying experience. Our team is passionate about helping you find the perfect vehicle that fits your needs and budget.</p>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Cars</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h3>Contact Us</h3>
+                <p>Email: info@carsales.com</p>
+                <p>Phone: (123) 456-7890</p>
+                <p>Address: 123 Car St, Auto City, CA 90001</p>
+            </div>
+            <div class="footer-section social">
+                <h3>Follow Us</h3>
+                <a href="#"><i class="fab fa-facebook-square"></i></a>
+                <a href="#"><i class="fab fa-twitter-square"></i></a>
+                <a href="#"><i class="fab fa-instagram-square"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Car Sales. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="./script.js"></script>
+</body>
+</html>

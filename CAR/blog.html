@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog-fantasycar</title>
+    <link rel="stylesheet" href="./blog.css">
+    <style>
+    section {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      opacity: 0; /* Initially hidden */
+      transform: translateY(50px); /* Initial position for animation */
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+
+    section.visible {
+      opacity: 1; /* Fully visible */
+      transform: translateY(0); /* Reset position */
+    }
+    </style>
+</head>
+<body>
+    <div class="head">
+        <header class="header" id="head" >
+            <div class="logo">
+                <a href="./index.html"><img src="./assets/logo.png" alt=""></a>
+            </div>
+
+            <div class="navSearch">
+                <form action="/search" method="GET">
+                    <input type="text" name="query" placeholder="Find Ride... " required>
+                    <span><i class="fas fa-search"></i></span>
+                    
+                </form>
+            </div>
+
+            <div class="navbar">
+                <nav>
+                    <ul>
+                        <li><a href="./index.html" id="home">Home</a></li>
+                        <li><a href="./cars.html" id="cars" >Cars</a></li>
+                        <li><a href="./about.html" id="about"  >About</a></li>
+                        <li><a href="./services.html" id="services">Services</a></li>
+                        <li><a href="./financing.html" id="financing">Financing</a></li>
+                        <li><a href="./contact.html" id="contact">Contact Us</a></li>
+                        <li><a href="./blog.html" id="blog" class="active">Blog</a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+
+            <div class="buttons">
+                <a href=""><button class="signup"><p>Sign up</p></button></a>
+                <a href=""><button class="login"><p>Log in</p></button></a>
+            </div>
+        </header>
+    </div>
+    <div class="wish">
+        <div class="wishlist-icon">
+            <a href="./wishlist">
+                <img src="./assets/wishlist.png" alt="">
+            </a> <!-- Heart character -->
+        </div>
+    </div>
+</body>
+</html>
